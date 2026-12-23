@@ -1,0 +1,18 @@
+# vim:ft=gitconfig
+[user]
+	name = Koye64
+	email = me@koye64.com
+	signingkey = /home/koye/.ssh/id_ed25519_git_signing.pub
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[tag]
+	gpgsign = true
+[init]
+	defaultBranch = main
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
