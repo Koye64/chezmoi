@@ -13,9 +13,15 @@
     "modules": [
         "break",
         {
-            "type": "custom",
+            "type": "command",
             "key": "  PC",
-            "format": "Framework 13",
+            {{- if eq .chezmoi.hostname "framework13" }}
+            "text": "echo 'Framework 13'",
+            {{- else if eq .chezmoi.hostname "deerboy" }}
+            "text": "echo 'Deerboy'",
+            {{- else }}
+            "text": "cat /sys/devices/virtual/dmi/id/{board_vendor,board_name} | tr '\n' ' '",
+            {{- end }}
             "keyColor": "green"
         },
         {
