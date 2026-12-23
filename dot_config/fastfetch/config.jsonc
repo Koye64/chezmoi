@@ -77,19 +77,19 @@
             "keyColor": "red"
         },
         {
-            "type": "command",
-            "text": "echo \"$USER@$HOSTNAME\"",
-            "key": "├┬╴ ",
-            "keyColor": "red"
-        },
-        {
             "type": "localip",
-            "key": "├├╴󰈀 ",
+            "key": "├┬╴󰈀 ",
             "keyColor": "red"
         },
         {
             "type": "battery",
-            "key": "╰┴╴ ",
+            "key": "├├╴ ",
+            "keyColor": "red"
+        },
+        {
+            "type": "command",
+            "text": "echo \"$USER@$HOSTNAME\"",
+            "key": "╰┴╴ ",
             "keyColor": "red"
         }
     ]
