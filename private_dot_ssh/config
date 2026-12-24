@@ -1,0 +1,16 @@
+Host koye64.com
+    HostName ssh.koye64.com
+    User root
+    ProxyCommand cloudflared access ssh --hostname %h
+    IdentityFile ~/.ssh/id_ed25519_koye64
+
+Host github.com
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/id_ed25519_github
+
+Host git.mailliw.org
+    HostName git.mailliw.org
+    User git
+    IdentityFile ~/.ssh/id_ed25519_mailliw
+
