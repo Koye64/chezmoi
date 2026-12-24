@@ -41,7 +41,8 @@ typeset -U path PATH
 path=(~/.local/bin $path)
 export PATH
 
-# Functionality
+# Shell functionality
+setopt AUTO_CD
 unsetopt beep
 autoload -Uz edit-command-line
 zle -N edit-command-line
@@ -61,7 +62,7 @@ bindkey '^e' autosuggest-clear
 
 source ~/.local/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
-# Aliases
+# Aliases & functions
 compdef eza=ls
 alias ls='eza --icons=auto --git'
 alias ll='ls -lh'
@@ -79,6 +80,8 @@ if [[ -n "$KITTY_WINDOW_ID" ]]; then
     alias kdiff='kitten diff'
     alias ssh='kitten ssh'
 fi
+
+mkcd() { mkdir -p "$1" && cd "$1" }
 
 # Prompt
 if [[ -n "$KITTY_WINDOW_ID" && -z "$NVIM" ]]; then
