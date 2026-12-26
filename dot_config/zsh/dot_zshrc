@@ -51,7 +51,7 @@ bindkey ' ' magic-space
 
 # Plugins
 local pkgfile_zsh='/usr/share/doc/pkgfile/command-not-found.zsh'
-if [[ -x $pkgfile_zsh ]]; then
+if [[ -f $pkgfile_zsh ]]; then
     source $pkgfile_zsh
 fi
 
