@@ -1,3 +1,4 @@
+# vim:ft=sshconfig
 Host koye64.com
     HostName ssh.koye64.com
     User root
@@ -13,4 +14,9 @@ Host git.mailliw.org
     HostName git.mailliw.org
     User git
     IdentityFile ~/.ssh/id_ed25519_mailliw
+
+Host tangled.org
+    Hostname tangled.org
+    User git
+    IdentityFile ~/.ssh/id_ed25519_tangled
 
