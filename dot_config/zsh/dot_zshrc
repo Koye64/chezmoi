@@ -1,4 +1,4 @@
-# ~/.zshrc
+# ~/.config/zsh/.zshrc
 # vim:ft=zsh
 #
 # Koye's ZSH :3
@@ -87,9 +87,11 @@ fi
 mkcd() { mkdir -p "$1" && cd "$1" }
 
 # Prompt
-if [[ -n "$KITTY_WINDOW_ID" && -z "$NVIM" ]]; then
+if [[ -n "$KITTY_WINDOW_ID" && -z "$NVIM" ]] && (( $+commands[fastfetch] )); then
     fastfetch
 fi
 
-eval "$(starship init zsh)"
+if (( $+commands[starship] )); then
+    eval "$(starship init zsh)"
+fi
 
