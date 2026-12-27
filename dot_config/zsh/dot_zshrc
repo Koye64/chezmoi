@@ -87,9 +87,9 @@ fi
 mkcd() { mkdir -p "$1" && cd "$1" }
 
 clg() {
-    pushd $(chezmoi source-path)
+    pushd -q $(chezmoi source-path)
     lg
-    popd
+    popd -q
 }
 
 # Prompt
