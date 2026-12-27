@@ -98,6 +98,7 @@ if [[ -n "$KITTY_WINDOW_ID" && -z "$NVIM" ]] && (( $+commands[fastfetch] )); the
 fi
 
 if (( $+commands[starship] )); then
+    export STARSHIP_LOG=error
     eval "$(starship init zsh)"
 fi
 
