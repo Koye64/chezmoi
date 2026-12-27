@@ -9,7 +9,7 @@ Host github.com
     User git
     IdentityFile ~/.ssh/id_ed25519_github
 
-Host capstone/github.com
+Host capstone_github.com
     HostName github.com
     User git
     IdentityFile ~/.ssh/id_ed25519_capstone
