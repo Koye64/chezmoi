@@ -18,5 +18,5 @@ Host git.mailliw.org
 Host tangled.org
     Hostname tangled.org
     User git
-    IdentityFile ~/.ssh/id_ed25519_tangled
+    IdentityFile ~/.ssh/id_mldsa44_ed25519
 
