@@ -63,12 +63,15 @@ bindkey '^e' autosuggest-clear
 source ~/.local/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 
 # Aliases & functions
-compdef eza=ls
-alias ls='eza --icons=auto --git'
+if (( $+commands[eza] )); then
+    alias ls='eza --icons=auto --git --color=auto'
+    alias etree='ls --tree'
+else
+    alias ls='ls --color=auto'
+fi
 alias ll='ls -lh'
 alias la='ls -lah'
 alias lg='lazygit'
-alias etree='ls --tree'
 
 alias open='xdg-open'
 
