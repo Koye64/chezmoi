@@ -93,7 +93,7 @@ clg() {
 }
 
 # Prompt
-if [[ -n "$KITTY_WINDOW_ID" && -z "$NVIM" ]] && (( $+commands[fastfetch] )); then
+if [[ -t 1 && -z $NVIM && -n $commands[fastfetch] && $TERM_PROGRAM == (ghostty|WezTerm) ]]; then
     fastfetch
 fi
 
