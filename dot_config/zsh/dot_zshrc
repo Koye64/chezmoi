@@ -84,6 +84,10 @@ if [[ -n "$KITTY_WINDOW_ID" ]]; then
     alias ssh='kitten ssh'
 fi
 
+if [[ "$TERM_PROGRAM" == "WezTerm" ]]; then
+    alias ssh='wezterm ssh'
+fi
+
 mkcd() { mkdir -p "$1" && cd "$1" }
 
 clg() {
