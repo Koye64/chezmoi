@@ -7,10 +7,12 @@ config.font_size = 11.0
 config.initial_cols = 128
 config.initial_rows = 32
 
-config.max_fps = 120
-config.animation_fps = 120
+config.max_fps = 280
+config.animation_fps = 1
 
 config.default_cursor_style = 'BlinkingBar'
+config.underline_thickness = 2
+config.cursor_thickness = '100%'
 config.cursor_blink_rate = 500
 config.cursor_blink_ease_in = 'Constant'
 config.cursor_blink_ease_out = 'Constant'
