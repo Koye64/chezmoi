@@ -1,7 +1,7 @@
 # ~/.config/zsh/.zshenv
 # vim:ft=zsh
 
-# Program-specified environment handling
+# Program-specified environment
 if [ -e ~/.nix-profile/etc/profile.d/nix.sh ]; then . ~/.nix-profile/etc/profile.d/nix.sh; fi
 if [ -e ~/.rokit/env ]; then . ~/.rokit/env; fi
 if [ -e ~/.cargo/env ]; then . ~/.cargo/env; fi
