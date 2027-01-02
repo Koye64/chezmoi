@@ -97,7 +97,7 @@ clg() {
 }
 
 # Prompt
-if [[ -t 1 && -z $NVIM && -n $commands[fastfetch] && $TERM_PROGRAM == (ghostty|WezTerm) ]]; then
+if [[ -t 1 && -z $NVIM && -n $commands[fastfetch] && ( $TERM_PROGRAM == WezTerm || $TERM == (*ghostty*|*kitty*) ) ]]; then
     fastfetch
 fi
 
